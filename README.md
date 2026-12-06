@@ -1,76 +1,94 @@
-# TSW
-----------PokéCave----------
+# PokéCave
 
-Università degli Studi di Salerno
-Corso di Laurea in Informatica
-Tecnologie Software per il Web – Project Proposal
+PokéCave is a full-stack e-commerce web application dedicated to Pokémon products and collectibles.
 
+Developed as part of the **Software Technologies for the Web** course at the **University of Salerno**, the platform provides an online marketplace designed for Pokémon fans and collectors.
 
-----------Informazioni sul progetto----------
+---
 
-- Titolo del progetto: PokéCave  
-- Nome del gruppo: PokéForce Protocol  
-- Docente: Attilio Della Greca  
-- Studenti:
-  - Thomas Giordano (Mat. 0512121628)  
-  - Alessandro D’Apolito (Mat. 0512122411)  
-- Anno Accademico: 2025/2026  
+## Academic Information
 
+- **Course:** Software Technologies for the Web
+- **University:** University of Salerno
+- **Professor:** Attilio Della Greca
+- **Academic Year:** 2025/2026
 
-----------Obiettivo del progetto----------
+### Development Team
 
-PokéCave è un sito e-commerce dedicato alla vendita di prodotti a tema Pokémon, tra cui:
+- Thomas Giordano
+- Alessandro D'Apolito
 
-- Carte collezionabili
-- Box sigillati
-- Set speciali
-- Gadget ufficiali (peluche, figure, abbigliamento)
-- Mystery box esclusive
+---
 
-L’obiettivo della piattaforma è offrire un punto di riferimento affidabile e aggiornato per collezionisti e appassionati del mondo Pokémon, garantendo:
+## Project Overview
 
-- Prodotti verificati e autentici
-- Descrizioni dettagliate e trasparenti
-- Esperienza d’acquisto semplice e sicura
-- Community attiva e coinvolta
+PokéCave is an e-commerce platform focused on the sale of Pokémon-related products, including:
 
-Il progetto punta a creare un ambiente dove l’utente possa scoprire nuovi prodotti, ampliare la propria collezione e vivere un’esperienza immersiva nel mondo Pokémon.
+- Trading cards
+- Sealed boxes
+- Special collections
+- Official merchandise
+- Exclusive mystery boxes
 
+The platform aims to provide collectors and enthusiasts with a secure, intuitive, and engaging shopping experience.
 
-----------Funzionalità del sito----------
+---
 
-Utente ospite (non registrato)
-- Navigazione del sito
-- Consultazione catalogo prodotti
-- Registrazione
-- Login
-- Visualizzazione recensioni prodotti
-- Accesso a link esterni e social di PokéCave
+## Features
 
-Utente registrato
-- Gestione carrello (aggiunta/rimozione prodotti)
-- Acquisto prodotti
-- Visualizzazione carrello
-- Utilizzo gift card e codici sconto
+### Guest Users
 
-Amministratore
-- Gestione prodotti (aggiunta, modifica, eliminazione)
-- Aggiornamento prezzi
-- Gestione banner pubblicitari
-- Gestione ordini
-- Gestione spedizioni e assistenza
-- Manutenzione generale del sito
+- Browse the website
+- Explore the product catalog
+- Register an account
+- Log in
+- View product reviews
+- Access social and external links
 
-----------Tecnologie utilizzate----------
-Frontend
-  -HTML
-  -CSS
-  -JavaScript
+### Registered Users
 
-Backend
-  -Java
-  -Database
-  -MySQL
+- Manage shopping cart
+- Purchase products
+- View cart contents
+- Use gift cards and discount coupons
 
-Obiettivo finale
-Creare una piattaforma e-commerce completa, moderna e affidabile, dedicata al mondo Pokémon, capace di offrire un’esperienza utente fluida, sicura e coinvolgente.
+### Administrators
+
+- Add, edit and remove products
+- Update product prices
+- Manage customer orders
+- Handle shipments and customer support
+- Manage promotional banners
+- Perform platform maintenance
+
+---
+
+## Technologies
+
+### Frontend
+
+- HTML
+- CSS
+- JavaScript
+
+### Backend
+
+- Java
+
+### Database
+
+- MySQL
+
+---
+
+## Project Goal
+
+The objective of PokéCave is to create a modern, reliable and user-friendly e-commerce platform dedicated to the Pokémon universe, offering a secure and immersive shopping experience for collectors and enthusiasts.
+
+---
+
+## Repository Information
+
+This repository contains the final version of the project developed for the Software Technologies for the Web course.
+
+The project was developed collaboratively by the members of the development team listed above.
